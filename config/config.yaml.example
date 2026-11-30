@@ -1,0 +1,6 @@
+base_url: "https://ru.yougile.com/api-v2"
+login: "your_email@example.com"
+password: "your_password"
+company_id: "your_company_id"
+api_key: "your_api_key"
+ui_url: "https://ru.yougile.com"
